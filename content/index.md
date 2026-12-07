@@ -6,7 +6,7 @@ title: Welcome to The World of Steppe
 
 ```zoommap
 imageBases:
-  - path: assets/maap.png
+  - path: player_map.png
 markers: player_map.markers.json
 markerLayers:
   - Default
