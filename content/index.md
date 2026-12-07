@@ -1,9 +1,8 @@
 ---
 title: Welcome to The World of Steppe
 ---
-Test
-
 # The Adventurers:
+[[Olga]]
 
 ```zoommap
 imageBases:
