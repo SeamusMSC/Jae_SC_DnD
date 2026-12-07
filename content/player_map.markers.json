@@ -9,7 +9,7 @@
       "name": "Default",
       "visible": true,
       "locked": true,
-      "boundBase": "maap.png"
+      "boundBase": "player_map.png"
     }
   ],
   "markers": [
@@ -343,11 +343,11 @@
   ],
   "bases": [
     {
-      "path": "maap.png"
+      "path": "player_map.png"
     }
   ],
   "overlays": [],
-  "activeBase": "maap.png",
+  "activeBase": "player_map.png",
   "measurement": {
     "displayUnit": "km",
     "scales": {},
