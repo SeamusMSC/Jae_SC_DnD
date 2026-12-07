@@ -7,7 +7,7 @@ title: Welcome to The World of Steppe
 ```zoommap
 imageBases:
   - path: assets/maap.png
-markers: assets/player_map.markers.json
+markers: player_map.markers.json
 markerLayers:
   - Default
 minZoom: 0.05
