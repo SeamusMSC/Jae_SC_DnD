@@ -7,7 +7,7 @@ Test
 
 ```zoommap
 imageBases:
-  - path: ../../maap.png
+  - path: maap.png
 markers: maap.markers.json
 markerLayers:
   - Default

@@ -46,6 +46,11 @@ configuration:
     enableSiteMap: true
     enableRSS: true
 plugins:
+  - source: "@quartz-community/obsidian-plugin-ttrpg-tools-maps"
+    enabled: true
+    options:
+      blockLanguage: zoommap
+      inlineBlockHeaderId: ZOOMMAP-DATA
   - source: "@quartz-community/created-modified-date"
     enabled: true
     options:
@@ -249,6 +254,14 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
+  - source: "@quartz-community/obsidian-plugin-ttrpg-tools-maps"
+    enabled: true
+    options:
+      blockLanguage: zoommap
+      inlineBlockHeaderId: ZOOMMAP-DATA
+      maxInlineDataBytes: 0
+      defaultIconKey: pin-red
+    order: 55
 layout:
   groups:
     toolbar:
