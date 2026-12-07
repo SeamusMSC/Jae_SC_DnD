@@ -20,5 +20,5 @@ resizeHandle: native
 render: dom
 imageRendering: auto
 id: map-mwmj8s38
-markers: /Player-Wiki/content/player_map.markers.json
+markers: Player-Wiki/content/player_map.markers.json
 ```
