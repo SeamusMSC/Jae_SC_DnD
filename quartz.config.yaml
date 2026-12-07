@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: SeamusMSC.github.io/Jae_SC-DnD
+  baseUrl: seamusmsc.github.io/Jae_SC-DnD
   ignorePatterns:
     - private
     - templates
