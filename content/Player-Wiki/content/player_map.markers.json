@@ -1,0 +1,707 @@
+{
+  "size": {
+    "w": 7200,
+    "h": 4092
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": true,
+      "boundBase": "player_map.png"
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_uxhnp3",
+      "x": 0.6666516001186451,
+      "y": 0.49555488114813845,
+      "layer": "default",
+      "link": "Port East",
+      "iconKey": "castle-flag",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_fcvgvd",
+      "x": 0.43585110300966945,
+      "y": 0.7185469609747157,
+      "layer": "default",
+      "link": "Paletuv",
+      "iconKey": "castle-flag",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_u7ez5t",
+      "x": 0.8737513534637907,
+      "y": 0.8549797228805961,
+      "layer": "default",
+      "link": "Azure the Floating City",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below",
+      "iconColor": "#f5b400"
+    },
+    {
+      "type": "pin",
+      "id": "marker_86hzrg",
+      "x": 0.5105982697301842,
+      "y": 0.1343718833073044,
+      "layer": "default",
+      "link": "Bandit Town",
+      "iconKey": "heart-tower",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_5cy4j7",
+      "x": 0.16372420625703196,
+      "y": 0.22315642669763736,
+      "layer": "default",
+      "link": "Brittleback",
+      "iconKey": "heart-tower",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_8vmac3",
+      "x": 0.8858708721304138,
+      "y": 0.11297247445979279,
+      "layer": "default",
+      "link": "City of Light",
+      "iconKey": "heart-tower",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_i0aour",
+      "x": 0.6413031825551407,
+      "y": 0.852419908041806,
+      "layer": "default",
+      "link": "Convet",
+      "iconKey": "castle-flag",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_mt21qy",
+      "x": 0.43787228245405246,
+      "y": 0.22081247499340148,
+      "layer": "default",
+      "link": "Eidechse",
+      "iconKey": "castle-flag",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_b6m2j1",
+      "x": 0.34028586116243126,
+      "y": 0.32828784871182765,
+      "layer": "default",
+      "link": "Eldermark",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_xa4pi2",
+      "x": 0.9233796371694047,
+      "y": 0.3224626842788455,
+      "layer": "default",
+      "link": "Gioca",
+      "iconKey": "heart-tower",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_kng1a3",
+      "x": 0.40976708976362375,
+      "y": 0.16148516202258428,
+      "layer": "default",
+      "link": "Havenbrook",
+      "iconKey": "heart-tower",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_u4776w",
+      "x": 0.49205960367927265,
+      "y": 0.5896934723983411,
+      "layer": "default",
+      "link": "Kingdom of Rejects",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_5f7l4w",
+      "x": 0.5092563468706595,
+      "y": 0.685726114804976,
+      "layer": "default",
+      "link": "Littleton",
+      "iconKey": "heart-tower",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_gegcul",
+      "x": 0.19162787528178418,
+      "y": 0.9389603407608126,
+      "layer": "default",
+      "link": "Luneirton",
+      "iconKey": "heart-tower",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_xqcvim",
+      "x": 0.25344280734224217,
+      "y": 0.37776942765996513,
+      "layer": "default",
+      "link": "Maigi",
+      "iconKey": "heart-tower",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_0fvmff",
+      "x": 0.14153318985603575,
+      "y": 0.4068983112825007,
+      "layer": "default",
+      "link": "Mudbrick",
+      "iconKey": "heart-tower",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_sj5bb1",
+      "x": 0.5632148338413316,
+      "y": 0.09581940064849832,
+      "layer": "default",
+      "link": "Old Town",
+      "iconKey": "heart-tower",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_4h2e2b",
+      "x": 0.09931568654329737,
+      "y": 0.4684570322531655,
+      "layer": "default",
+      "link": "Orcdork",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_p06dkg",
+      "x": 0.5444333769073628,
+      "y": 0.8865508262585454,
+      "layer": "default",
+      "link": "Reilig",
+      "iconKey": "heart-tower",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_79kqsi",
+      "x": 0.2679031460557213,
+      "y": 0.2286024648134277,
+      "layer": "default",
+      "link": "Renim",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_w2quwu",
+      "x": 0.5816753865551597,
+      "y": 0.30944291331761314,
+      "layer": "default",
+      "link": "Sapphrite",
+      "iconKey": "castle-flag",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_zed27k",
+      "x": 0.1691211878878497,
+      "y": 0.4669659077321208,
+      "layer": "default",
+      "link": "Seatear",
+      "iconKey": "heart-tower",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_ruj66k",
+      "x": 0.09955274295369144,
+      "y": 0.8159334167003574,
+      "layer": "default",
+      "link": "Solarian City",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_toqxse",
+      "x": 0.7119664913841335,
+      "y": 0.05117472130530637,
+      "layer": "default",
+      "link": "Town of Stilts",
+      "iconKey": "heart-tower",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_bbyyiq",
+      "x": 0.20105556381249198,
+      "y": 0.8099041957449096,
+      "layer": "default",
+      "link": "Wigi",
+      "iconKey": "heart-tower",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    },
+    {
+      "type": "pin",
+      "id": "marker_8fvck3",
+      "x": 0.4224361050584409,
+      "y": 0.4246091988978998,
+      "layer": "default",
+      "link": "Goldfeather Park",
+      "iconKey": "archery-target",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below",
+      "iconColor": "#ffbb00"
+    },
+    {
+      "type": "pin",
+      "id": "marker_zsm7w4",
+      "x": 0.9170495585566507,
+      "y": 0.7228912654355442,
+      "layer": "default",
+      "link": "The Golden Gates",
+      "iconKey": "capitol",
+      "tooltip": "",
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below",
+      "iconColor": "#dfc311"
+    }
+  ],
+  "bases": [
+    {
+      "path": "player_map.png"
+    }
+  ],
+  "overlays": [],
+  "activeBase": "player_map.png",
+  "measurement": {
+    "displayUnit": "km",
+    "scales": {},
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [
+    {
+      "id": "draw_cfliqz",
+      "name": "Regions",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "drawings": [
+    {
+      "id": "draw_wzeff6",
+      "layerId": "draw_cfliqz",
+      "kind": "polygon",
+      "visible": true,
+      "polygon": [
+        {
+          "x": 0.504916324118473,
+          "y": 0.052280825141990055
+        },
+        {
+          "x": 0.5097314682565676,
+          "y": 0.05427432970149099
+        },
+        {
+          "x": 0.5139801248490039,
+          "y": 0.05826133882049288
+        },
+        {
+          "x": 0.5193617565327566,
+          "y": 0.0557694581211167
+        },
+        {
+          "x": 0.5233271693523639,
+          "y": 0.05078569672236434
+        },
+        {
+          "x": 0.5257634394035365,
+          "y": 0.039048799639149055
+        },
+        {
+          "x": 0.5289221962267131,
+          "y": 0.03968399162705216
+        },
+        {
+          "x": 0.5293734472014526,
+          "y": 0.035872839699633514
+        },
+        {
+          "x": 0.5340630377024504,
+          "y": 0.030027522649235684
+        },
+        {
+          "x": 0.5388282479956995,
+          "y": 0.028280744682502135
+        },
+        {
+          "x": 0.5375376702079445,
+          "y": 0.0253112221390551
+        },
+        {
+          "x": 0.5386296975668141,
+          "y": 0.02356444417232155
+        },
+        {
+          "x": 0.5407144770701107,
+          "y": 0.02670864451244194
+        },
+        {
+          "x": 0.5435934582889487,
+          "y": 0.02321508857897484
+        },
+        {
+          "x": 0.5460753386500159,
+          "y": 0.026184611122421875
+        },
+        {
+          "x": 0.5527267780176761,
+          "y": 0.025136544342381745
+        },
+        {
+          "x": 0.5552086583787434,
+          "y": 0.02810606688582878
+        },
+        {
+          "x": 0.5556057592365142,
+          "y": 0.03125026722594917
+        },
+        {
+          "x": 0.5537195301621031,
+          "y": 0.035442534346109694
+        },
+        {
+          "x": 0.5546130070920873,
+          "y": 0.03876141248290344
+        },
+        {
+          "x": 0.5583854652409095,
+          "y": 0.04138157943300376
+        },
+        {
+          "x": 0.5600731438864353,
+          "y": 0.04557384655316428
+        },
+        {
+          "x": 0.5661289319674393,
+          "y": 0.06304162622049979
+        },
+        {
+          "x": 0.5666253080396526,
+          "y": 0.07177551605416754
+        },
+        {
+          "x": 0.5682137114707357,
+          "y": 0.07876262792110174
+        },
+        {
+          "x": 0.5720854448340006,
+          "y": 0.0812081170745287
+        },
+        {
+          "x": 0.5741702243372971,
+          "y": 0.08050940588783528
+        },
+        {
+          "x": 0.5761557286261509,
+          "y": 0.08452699521132244
+        },
+        {
+          "x": 0.5760564534117082,
+          "y": 0.09378491843501026
+        },
+        {
+          "x": 0.5729789217639849,
+          "y": 0.10304284165869808
+        },
+        {
+          "x": 0.5698577338019307,
+          "y": 0.10713249915178231
+        },
+        {
+          "x": 0.56564261739943,
+          "y": 0.10943421101076745
+        },
+        {
+          "x": 0.5633170359359813,
+          "y": 0.12017553301936472
+        },
+        {
+          "x": 0.5684042453872753,
+          "y": 0.1344972956974944
+        },
+        {
+          "x": 0.5660786639238266,
+          "y": 0.13705475331858902
+        },
+        {
+          "x": 0.5551775008139109,
+          "y": 0.14421563465765386
+        },
+        {
+          "x": 0.5541600589236522,
+          "y": 0.15035353294828088
+        },
+        {
+          "x": 0.5563402915456352,
+          "y": 0.1603276176705498
+        },
+        {
+          "x": 0.5400046844028489,
+          "y": 0.17602736759137733
+        },
+        {
+          "x": 0.5348638099260009,
+          "y": 0.18507289453011283
+        },
+        {
+          "x": 0.533492910065508,
+          "y": 0.19653056198584448
+        },
+        {
+          "x": 0.5252675109025512,
+          "y": 0.1947214565980974
+        },
+        {
+          "x": 0.5190984615303337,
+          "y": 0.20256091327833484
+        },
+        {
+          "x": 0.5187557365652105,
+          "y": 0.2158276861218136
+        },
+        {
+          "x": 0.5071030877510215,
+          "y": 0.2128125104755684
+        },
+        {
+          "x": 0.5023049382392967,
+          "y": 0.19773663224434254
+        },
+        {
+          "x": 0.4961358888670791,
+          "y": 0.21522465099256455
+        },
+        {
+          "x": 0.47214514130845503,
+          "y": 0.21703375638031167
+        },
+        {
+          "x": 0.4594643175988966,
+          "y": 0.18808807017635798
+        },
+        {
+          "x": 0.4574079678081574,
+          "y": 0.17361522707438118
+        },
+        {
+          "x": 0.4464407689242149,
+          "y": 0.17482129733287924
+        },
+        {
+          "x": 0.43718719486588853,
+          "y": 0.15190596242141594
+        },
+        {
+          "x": 0.4395862696217509,
+          "y": 0.1392422247071862
+        },
+        {
+          "x": 0.4296472456331781,
+          "y": 0.13140276802694878
+        },
+        {
+          "x": 0.4224500213655909,
+          "y": 0.1145177844079758
+        },
+        {
+          "x": 0.42176457143534446,
+          "y": 0.0934115548842596
+        },
+        {
+          "x": 0.4293045206680549,
+          "y": 0.08436602794552409
+        },
+        {
+          "x": 0.4293045206680549,
+          "y": 0.0723053253605434
+        },
+        {
+          "x": 0.43341722024953333,
+          "y": 0.060847657904811746
+        },
+        {
+          "x": 0.43796463012192594,
+          "y": 0.06234291503380631
+        },
+        {
+          "x": 0.4471972250650961,
+          "y": 0.06915534910406715
+        },
+        {
+          "x": 0.45325301314610017,
+          "y": 0.08732183995809606
+        },
+        {
+          "x": 0.45593344393605284,
+          "y": 0.07858795012442832
+        },
+        {
+          "x": 0.45990445251376044,
+          "y": 0.07369697181757437
+        },
+        {
+          "x": 0.46288270894704114,
+          "y": 0.07457036080094116
+        },
+        {
+          "x": 0.46496748845033764,
+          "y": 0.07614246097100134
+        },
+        {
+          "x": 0.47251240474798206,
+          "y": 0.06688453774731354
+        },
+        {
+          "x": 0.47838208705588836,
+          "y": 0.048735477454671404
+        },
+        {
+          "x": 0.483165347388127,
+          "y": 0.04047798161193099
+        },
+        {
+          "x": 0.48271409641338753,
+          "y": 0.025709767893183723
+        },
+        {
+          "x": 0.4853313520668766,
+          "y": 0.025550969896207948
+        },
+        {
+          "x": 0.49020486259406326,
+          "y": 0.02872692983572349
+        },
+        {
+          "x": 0.4901146123991153,
+          "y": 0.042859951566567654
+        },
+        {
+          "x": 0.49426612136671877,
+          "y": 0.05016465942745339
+        },
+        {
+          "x": 0.49670287663031204,
+          "y": 0.050799851415356506
+        },
+        {
+          "x": 0.5000421338433844,
+          "y": 0.044765527530276975
+        },
+        {
+          "x": 0.5032911408615087,
+          "y": 0.047147497484913634
+        },
+        {
+          "x": 0.5034716412514045,
+          "y": 0.04810028546676829
+        }
+      ],
+      "style": {
+        "strokeColor": "#ff0000",
+        "strokeWidth": 2,
+        "fillColor": "#ff0000",
+        "fillOpacity": 0.15,
+        "strokeOpacity": 0.25,
+        "fillPattern": "solid",
+        "label": "Red Wastes",
+        "regionHoverPreview": false,
+        "regionLink": "Red Wastes",
+        "regionTooltip": "Red Wastes"
+      }
+    }
+  ],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": []
+}

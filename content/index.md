@@ -7,18 +7,18 @@ title: Welcome to The World of Steppe
 ```zoommap
 imageBases:
   - path: player_map.png
-markers: player_map.markers.json
 markerLayers:
   - Default
 minZoom: 0.05
 maxZoom: 8
 wrap: false
 responsive: false
-width: 100%
-height: 480px
+width: 698px
+height: 479px
 resizable: true
 resizeHandle: native
 render: dom
 imageRendering: auto
 id: map-mwmj8s38
+markers: /Player-Wiki/content/player_map.markers.json
 ```
