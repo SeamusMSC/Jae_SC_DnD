@@ -1,4 +1,3 @@
 - shanty town
 - where all the poor/exiled go
-- Ruled by [[KoR Demon]], planning on attacking [[Player-Wiki/Jae_SC_DnD/content/Cities/Paletuv]]
 - 
