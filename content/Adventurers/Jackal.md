@@ -5,7 +5,7 @@ Amelia
 Tiefling Ranger he/him
 Thief from the [[Kingdom of Rejects]]
 - Seller of variety of things (bad blood with a previous client)
-- kind of rivalry with [[Kofi]]
+- kind of rivalry with [[Player-Wiki/Jae_SC_DnD/content/Adventurers/Kofi]]
 - Connection to [[Mr Cash]]
 
 
