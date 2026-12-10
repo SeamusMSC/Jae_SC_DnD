@@ -2,10 +2,10 @@
 title: Welcome to The World of Steppe
 ---
 # The Adventurers:
-[[Player-Wiki/Jae_SC_DnD/content/Adventurers/Cove|Cove]]
-[[Player-Wiki/Jae_SC_DnD/content/Adventurers/Jackal|Jackal]]
-[[Player-Wiki/Jae_SC_DnD/content/Adventurers/Kofi|Kofi]]
-[[Player-Wiki/Jae_SC_DnD/content/Adventurers/Olga|Olga]]
+[[Jae_SC_DnD/Adventurers/Cove|Cove]]
+[[Jae_SC_DnD/Adventurers/Jackal|Jackal]]
+[[Jae_SC_DnD/Adventurers/Kofi|Kofi]]
+[[Jae_SC_DnD/Adventurers/Olga|Olga]]
 
 ```zoommap
 imageBases:
