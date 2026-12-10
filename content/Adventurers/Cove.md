@@ -1,9 +1,4 @@
 Hana
-	Past
-		The Fool innocent beginnings, youth, naivety, foolishness
-		
-	Present - finding place in world
-	Future - 
 Selkie Druid
 Healer from [[Cities/Seatear]]
 - Community occsionally terrrorized by [[Yana of the Thorned Crown]]

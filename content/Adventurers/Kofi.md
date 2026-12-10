@@ -1,7 +1,4 @@
 Nibu
-	Past - Mystery
-	Present - Hard work, protector
-	Future - 
 Rock Gnome Fighter
 Shell-less tortle of [[Cities/Eldermark]]
 - bad blood with shadier merchants and mafia of EM

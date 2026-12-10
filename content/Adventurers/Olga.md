@@ -1,7 +1,4 @@
 Madelyn
-	Past - Darkness, control
-	Present - Desire, arrogance
-	Future - learn to care
 Orc Barbarian she/her
 From [[Cities/Orcdork]]
 

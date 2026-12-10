@@ -1,7 +1,4 @@
 Amelia
-	Past - loss/betrayal?
-	Present - survival
-	Future - learn to give
 Tiefling Ranger he/him
 Thief from the [[Cities/Kingdom of Rejects]]
 - Seller of variety of things (bad blood with a previous client)
