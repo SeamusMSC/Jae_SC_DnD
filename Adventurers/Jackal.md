@@ -1,0 +1,12 @@
+Amelia
+	Past - loss/betrayal?
+	Present - survival
+	Future - learn to give
+Tiefling Ranger he/him
+Thief from the [[Kingdom of Rejects]]
+- Seller of variety of things (bad blood with a previous client)
+- kind of rivalry with [[Kofi]]
+- Connection to [[Mr Cash]]
+
+
+- From poverty, doesn't share past but clearly physically messed up
