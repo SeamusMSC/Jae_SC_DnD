@@ -1,0 +1,3 @@
+- Tiefling Capital
+- [[Crowning of Apollo]]
+- [[Demon 1]] has taken over, disguising himself as the prince, and using doppelgangers to impersonate the party  to frame them for the murder of the old king

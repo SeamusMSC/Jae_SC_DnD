@@ -3,7 +3,7 @@ Amelia
 	Present - survival
 	Future - learn to give
 Tiefling Ranger he/him
-Thief from the [[Kingdom of Rejects]]
+Thief from the [[Cities/Kingdom of Rejects]]
 - Seller of variety of things (bad blood with a previous client)
 - kind of rivalry with [[Player-Wiki/Jae_SC_DnD/content/Adventurers/Kofi]]
 - Connection to [[Mr Cash]]

@@ -1,6 +1,6 @@
-Jackal and Olga have come to [[Port East]] for a trade deal coordinated by someone working with [[Mr Cash]]
+Jackal and Olga have come to [[Cities/Port East]] for a trade deal coordinated by someone working with [[Mr Cash]]
 
-Cove and Kofi have come to [[Port East]] for a trade deal coordinated by someone working with [[Gerethomy Grayshield]]
+Cove and Kofi have come to [[Cities/Port East]] for a trade deal coordinated by someone working with [[Gerethomy Grayshield]]
 
 Both parties have some time to kill until the job, so they can hang around at the festival (use some stuff from witchlight)
 

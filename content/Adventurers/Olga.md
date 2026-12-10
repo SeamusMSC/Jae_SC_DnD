@@ -3,7 +3,7 @@ Madelyn
 	Present - Desire, arrogance
 	Future - learn to care
 Orc Barbarian she/her
-From [[Orcdork]]
+From [[Cities/Orcdork]]
 
 - Was a high rank slave trader (hides past)
 	- tbd how thrown out
