@@ -1,2 +1,2 @@
-Wood Elves of the [[Sunken Tree]]
+Wood Elves of the [[Locations/Sunken Tree]]
 - Collect pearls

@@ -1,2 +1,2 @@
-- Watchers of the cemetery, [[Where Evil Lay at Rest]]
+- Watchers of the cemetery, [[Locations/Where Evil Lay at Rest]]
 - Hobbits

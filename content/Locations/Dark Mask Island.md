@@ -1,0 +1,2 @@
+- Believed to be location of a great pirate treasure
+- Abandoned Mansion 

@@ -1,2 +1,2 @@
-- Dragonborn Capital in the [[Havern Mountains]]
+- Dragonborn Capital in the [[Locations/Havern Mountains]]
 - 

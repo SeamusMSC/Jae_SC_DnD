@@ -4,7 +4,7 @@
 
 #### The Golden Colloseum
 - "Secret yearly gauntlet to auction relics at the Colloseum"
-- Losers are marched to the [[Portal to Hell]] and forced to drop in
+- Losers are marched to the [[Locations/Portal to Hell]] and forced to drop in
 
 #### Statue of the Victor
 - Build long ago for the stadium

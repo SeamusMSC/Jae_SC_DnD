@@ -1,0 +1,3 @@
+- Barely sentient, kept alive by the magic of [[Player-Wiki/Jae_SC_DnD/content/Locations/Where Evil Lay at Rest]]
+- "A hum is heard on full moons"
+- "A cult worships the Skeleton"

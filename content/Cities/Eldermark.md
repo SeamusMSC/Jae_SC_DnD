@@ -1,4 +1,4 @@
-- [[The Grand Market]]
+- [[Locations/The Grand Market]]
 - Primarily run by animal folk
 - Led by [[Mr Cash]]
 - 

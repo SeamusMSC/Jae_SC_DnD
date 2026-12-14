@@ -1,2 +1,2 @@
 - Sea Elves
-- Worshipers of the [[Temple of the Moon]]
+- Worshipers of the [[Locations/Temple of the Moon]]

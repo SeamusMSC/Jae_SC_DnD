@@ -1,0 +1,2 @@
+- Guarded by a ghost
+- "A Fruit of Wishes grows on the island"
