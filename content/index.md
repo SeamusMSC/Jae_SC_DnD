@@ -2,7 +2,10 @@
 title: Welcome to The World of Steppe
 ---
 # The Adventurers:
-[[Olga]]
+[[Adventurers/Cove]]
+[[Adventurers/Jackal]]
+[[Adventurers/Kofi]]
+[[Adventurers/Olga]]
 
 ```zoommap
 imageBases:
