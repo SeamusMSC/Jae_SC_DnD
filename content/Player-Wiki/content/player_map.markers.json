@@ -76,18 +76,6 @@
     },
     {
       "type": "pin",
-      "id": "marker_8vmac3",
-      "x": 0.8858708721304138,
-      "y": 0.11297247445979279,
-      "layer": "default",
-      "link": "City of Light",
-      "iconKey": "heart-tower",
-      "tooltip": "",
-      "tooltipLabelAlways": true,
-      "tooltipLabelPosition": "below"
-    },
-    {
-      "type": "pin",
       "id": "marker_i0aour",
       "x": 0.6413031825551407,
       "y": 0.852419908041806,
@@ -118,18 +106,6 @@
       "layer": "default",
       "link": "Eldermark",
       "iconKey": "capitol",
-      "tooltip": "",
-      "tooltipLabelAlways": true,
-      "tooltipLabelPosition": "below"
-    },
-    {
-      "type": "pin",
-      "id": "marker_xa4pi2",
-      "x": 0.9233796371694047,
-      "y": 0.3224626842788455,
-      "layer": "default",
-      "link": "Gioca",
-      "iconKey": "heart-tower",
       "tooltip": "",
       "tooltipLabelAlways": true,
       "tooltipLabelPosition": "below"
@@ -286,18 +262,6 @@
       "layer": "default",
       "link": "Solarian City",
       "iconKey": "capitol",
-      "tooltip": "",
-      "tooltipLabelAlways": true,
-      "tooltipLabelPosition": "below"
-    },
-    {
-      "type": "pin",
-      "id": "marker_toqxse",
-      "x": 0.7119664913841335,
-      "y": 0.05117472130530637,
-      "layer": "default",
-      "link": "Town of Stilts",
-      "iconKey": "heart-tower",
       "tooltip": "",
       "tooltipLabelAlways": true,
       "tooltipLabelPosition": "below"
@@ -703,5 +667,70 @@
   "secondScreen": {
     "showGrids": true
   },
-  "textLayers": []
+  "textLayers": [],
+  "deleted": [
+    {
+      "id": "undo_nplr2z",
+      "label": "Delete pin",
+      "createdAt": "2026-12-11T18:06:12.844Z",
+      "payload": {
+        "kind": "marker",
+        "marker": {
+          "type": "pin",
+          "id": "marker_toqxse",
+          "x": 0.7119664913841335,
+          "y": 0.05117472130530637,
+          "layer": "default",
+          "link": "Town of Stilts",
+          "iconKey": "heart-tower",
+          "tooltip": "",
+          "tooltipLabelAlways": true,
+          "tooltipLabelPosition": "below"
+        },
+        "index": 21
+      }
+    },
+    {
+      "id": "undo_6wdzx6",
+      "label": "Delete pin",
+      "createdAt": "2026-12-11T18:06:11.088Z",
+      "payload": {
+        "kind": "marker",
+        "marker": {
+          "type": "pin",
+          "id": "marker_8vmac3",
+          "x": 0.8858708721304138,
+          "y": 0.11297247445979279,
+          "layer": "default",
+          "link": "City of Light",
+          "iconKey": "heart-tower",
+          "tooltip": "",
+          "tooltipLabelAlways": true,
+          "tooltipLabelPosition": "below"
+        },
+        "index": 5
+      }
+    },
+    {
+      "id": "undo_76wkpc",
+      "label": "Delete pin",
+      "createdAt": "2026-12-11T18:06:09.636Z",
+      "payload": {
+        "kind": "marker",
+        "marker": {
+          "type": "pin",
+          "id": "marker_xa4pi2",
+          "x": 0.9233796371694047,
+          "y": 0.3224626842788455,
+          "layer": "default",
+          "link": "Gioca",
+          "iconKey": "heart-tower",
+          "tooltip": "",
+          "tooltipLabelAlways": true,
+          "tooltipLabelPosition": "below"
+        },
+        "index": 9
+      }
+    }
+  ]
 }

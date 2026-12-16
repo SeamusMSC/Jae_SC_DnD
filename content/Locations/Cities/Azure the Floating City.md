@@ -1,0 +1,1 @@
+A "floating city" for only the richest of nobles. Many go there to spend their extra luxuries on gambling and relaxing

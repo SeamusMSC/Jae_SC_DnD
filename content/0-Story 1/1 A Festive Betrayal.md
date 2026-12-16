@@ -1,7 +1,7 @@
-Jackal and Olga have come to [[Port East]] for a trade deal coordinated by someone working with [[Mr Cash]]
+Jackal and Olga have come to [[Locations/Cities/Port East]] for a trade deal coordinated by someone working with [[Mr Cash]]
 - Olga carrying package.
 
-Cove and Kofi have come to [[Port East]] for a trade deal coordinated by someone working with [[Gerethomy Grayshield]] (one of the tortles that took Kofi in)
+Cove and Kofi have come to [[Locations/Cities/Port East]] for a trade deal coordinated by someone working with [[Gerethomy Grayshield]] (one of the tortles that took Kofi in)
 - Kofi carrying the package. Stuffed in her backpack.
 
 Both parties have some time to kill until the job, so they can hang around at the annual Honeyfish festival (use some stuff from witchlight)

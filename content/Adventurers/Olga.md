@@ -1,7 +1,7 @@
 Madelyn
 
 Orc Barbarian she/her
-From [[Orcdork]]
+From [[Locations/Cities/Orcdork]]
 
 - Was a high rank in Orcdork (hides past)
 - Angry, desire for dominance, liked their position
