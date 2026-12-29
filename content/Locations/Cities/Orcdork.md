@@ -1,0 +1,3 @@
+- Orc/Ogre Capital
+- Slave Trade
+	- Slaves are sold to the Orcs and magically turned into automatons

@@ -1,0 +1,2 @@
+- Island covered in fog where all the plants are dead
+- The old research facility of the necromancer whose army now rests at [[Locations/Where Evil Lay at Rest]]

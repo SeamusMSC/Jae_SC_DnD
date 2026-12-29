@@ -1,0 +1,1 @@
+- A mysterious, patchwork mansion at the peak of the [[Locations/Barren North]]

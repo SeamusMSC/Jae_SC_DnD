@@ -1,0 +1,3 @@
+- Great battleground/cemetery
+- Those buried here are left not entirely dead, as a punishment of eternal suffering for their past crimes
+- Recently found that a few of the graves have been disturbed
