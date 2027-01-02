@@ -1,1 +1,0 @@
-Setting out from [[Locations/Cities/Port East]], the party sets out to follow the mysterious map they found in the package they recovered from the cultists

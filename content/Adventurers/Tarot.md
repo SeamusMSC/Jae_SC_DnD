@@ -1,4 +1,13 @@
-Past, Inner Burden, Outer Burden, Present, Inner Goal, Outer Goal, Future
+
+Past 
+Inner Burdern
+Outer Burden
+Present
+Inner Goal
+Outer Goals
+Future
+
+
 
 Cove
 - I see a young heart in search of a place to be. You led by your emotions, but must learn to find balance within to not be led astray.
@@ -41,7 +50,7 @@ Olga
 - Judgement: That is the reckoning you must face when the time comes. When you answer the call, your choice of redemption or rejection will determine your fate.
 
 
-The Tarot of [[Player-Wiki/docs/tags/plugin/index|Steppe]]:
+Steppe:
 - Oh now this is very interesting. There is another story here, unfolding to be larger than just you four...
 - The Hanged Man - Yes... this world was once in suspension
 - The Star - A higher power tried to save those that lived here
@@ -50,3 +59,26 @@ The Tarot of [[Player-Wiki/docs/tags/plugin/index|Steppe]]:
 - Judgement - But it will be you who can cast judgement on the judges. However, this will end is up to your decisions;
 	- Death - An ending, to clear the way for something new
 	- Temperance - Or balance, a return to where things was meant to be.
+
+0 The Fool - Innocent beginnings, youth, naivety, foolishness
+1 The Magician - Creative skill, personal endeavors, abuse of power, ego
+2 High Priestess - Spiritual Connection, Wisdom, Ignorance, Prejudice
+3 The Empress - Nature, Selflessness, Rash, Wasted Energy
+4 The Emperor - Authority, structure, rigidity, coldness
+5 The Heirophant - tradition, ethics, stagnation, conservative
+6 The Lovers - Partnerships, union, obligation, choice
+7 The Chariot - direction, willpower, single-minded, aggression
+8 Strength - Bravery, focus, 
+9 The Hermit - Contemplation, inner guidance, isolation, loneliness
+10 Wheel of Fortune - Change, cycles, uncontrolled, bad luck
+11 Justice - clarity, truth, unfair, unaccountability
+12 Hanged Man - sacrifice, release, hesitance, waste
+13 Death - end of cycle, metamorphosis, stagnant, decay
+14 Temperance - patience, middle path, extremes, lack of balance
+15 The Devil - addiction, materialism, freedom, release, restored control
+16 The Tower - sudden disaster, broken pride, fear of suffering, unavoidable
+17 The Star - hope, faith, insecurity, discouragement
+18 The Moon - unconscious, intuition, misinterpretation, illusions
+19 The Sun - joy, celebration, disassociation, ignorance
+20 Judgement - reflection, reckoning, doubt, self loathing
+21 The World - fulfillment, completion

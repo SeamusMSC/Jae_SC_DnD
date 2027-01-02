@@ -9,15 +9,15 @@ title: Welcome to The World of Steppe
 
 ```zoommap
 imageBases:
-  - path: player_map.png
+  - path: Steppe_Mainland.png
 markerLayers:
   - Default
 minZoom: 0.05
 maxZoom: 8
 wrap: false
 responsive: false
-width: 698px
-height: 479px
+width: 940px
+height: 780px
 resizable: true
 resizeHandle: native
 render: dom
@@ -25,3 +25,7 @@ imageRendering: auto
 id: map-mwmj8s38
 markers: Player-Wiki/content/player_map.markers.json
 ```
+
+# The Story:
+[[0-Story/1 A Festive Betrayal|A Festive Betrayal]]
+[[0-Story/2 The Road to Littleton|The Road to Littleton]]
