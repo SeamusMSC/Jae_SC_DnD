@@ -11,7 +11,7 @@ title: Welcome to The World of Steppe
 imageBases:
   - path: player_map.png
 markerLayers:
-  - Default
+  - path: player_map.markers.json
 minZoom: 0.05
 maxZoom: 8
 wrap: false
