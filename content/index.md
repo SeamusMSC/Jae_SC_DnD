@@ -12,7 +12,7 @@ imageBases:
   - path: player_map.png
 markerLayers:
   - path: Steppe_Mainland.markers.json
-minZoom: 0.05
+minZoom: 0.2
 maxZoom: 8
 wrap: false
 responsive: false
