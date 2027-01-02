@@ -5,144 +5,31 @@
   },
   "layers": [
     {
-      "id": "layer_eezr3j",
-      "name": "Locations",
+      "id": "default",
+      "name": "Default",
       "visible": true,
-      "locked": true
-    },
-    {
-      "id": "layer_7aykm6",
-      "name": "Characters",
-      "visible": true
+      "locked": false
     }
   ],
   "markers": [
     {
       "type": "pin",
-      "id": "marker_27m8wl",
-      "x": 0.9732132783122673,
-      "y": 0.6478215086719614,
-      "layer": "layer_eezr3j",
-      "link": "Locations/Cities/Port East",
-      "iconKey": "capitol",
-      "tooltip": "",
-      "scaleLikeSticker": true,
-      "tooltipLabelAlways": true,
-      "tooltipLabelPosition": "below"
-    },
-    {
-      "type": "pin",
-      "id": "marker_74psms",
-      "x": 0.8692517006704649,
-      "y": 0.547391091309906,
-      "layer": "layer_eezr3j",
-      "link": "Littleton",
-      "iconKey": "heart-tower",
-      "tooltip": "",
-      "tooltipLabelAlways": true,
-      "tooltipLabelPosition": "below",
-      "scaleLikeSticker": true
-    },
-    {
-      "type": "pin",
-      "id": "marker_w9re0e",
-      "x": 0.9599384862611835,
-      "y": 0.572024383735952,
-      "layer": "layer_eezr3j",
-      "link": "Seawedge",
-      "iconKey": "heart-tower",
-      "tooltip": "",
-      "scaleLikeSticker": true,
-      "tooltipLabelAlways": true,
-      "tooltipLabelPosition": "below"
-    },
-    {
-      "type": "pin",
-      "id": "marker_0d9hhj",
-      "x": 0.8722530204475393,
-      "y": 0.5518180721169457,
-      "layer": "layer_7aykm6",
-      "link": "Adventurers",
-      "iconKey": "diamond",
-      "tooltip": "",
-      "tooltipLabelAlways": true,
-      "tooltipLabelPosition": "below",
-      "iconColor": "#dba614",
-      "sizeOverride": 30
-    },
-    {
-      "type": "pin",
-      "id": "marker_0c34e5",
-      "x": 0.17932932325574402,
-      "y": 0.4572217856756888,
-      "layer": "layer_eezr3j",
-      "link": "Locations/Cities/Seatear",
-      "iconKey": "heart-tower",
-      "tooltip": "",
-      "tooltipLabelAlways": true,
-      "tooltipLabelPosition": "below",
-      "scaleLikeSticker": true
-    },
-    {
-      "type": "pin",
-      "id": "marker_qvo2p9",
-      "x": 0.46534494958705186,
-      "y": 0.34132951617431695,
-      "layer": "layer_eezr3j",
-      "link": "Locations/Cities/Eldermark",
-      "iconKey": "capitol",
-      "tooltip": "",
-      "scaleLikeSticker": true,
-      "tooltipLabelAlways": true,
-      "tooltipLabelPosition": "below"
-    },
-    {
-      "type": "pin",
-      "id": "marker_dtwtlu",
-      "x": 0.3263987669425869,
-      "y": 0.20497149386525562,
-      "layer": "layer_eezr3j",
-      "link": "Locations/Cities/Renim",
-      "iconKey": "capitol",
-      "tooltip": "",
-      "scaleLikeSticker": true,
-      "tooltipLabelAlways": true,
-      "tooltipLabelPosition": "below"
-    },
-    {
-      "type": "pin",
-      "id": "marker_zbm06r",
-      "x": 0.645991192183647,
-      "y": 0.643180012858956,
-      "layer": "layer_eezr3j",
-      "link": "Locations/Cities/Kingdom of Rejects",
-      "iconKey": "capitol",
-      "tooltip": "",
-      "scaleLikeSticker": true,
-      "tooltipLabelAlways": true,
-      "tooltipLabelPosition": "below"
-    },
-    {
-      "type": "pin",
-      "id": "marker_dwmqp5",
-      "x": 0.059571585327510224,
-      "y": 0.3934195488219834,
-      "layer": "layer_eezr3j",
-      "link": "Locations/Cities/Orcdork",
-      "iconKey": "capitol",
-      "tooltip": "",
-      "scaleLikeSticker": true,
-      "tooltipLabelAlways": true,
-      "tooltipLabelPosition": "below"
+      "id": "marker_joffcl",
+      "x": 0.461342728518301,
+      "y": 0.283971138440481,
+      "layer": "default",
+      "link": "Olga",
+      "iconKey": "pinRed",
+      "tooltip": ""
     }
   ],
   "bases": [
     {
-      "path": "Steppe_Mainland.png"
+      "path": "assets/maap.png"
     }
   ],
   "overlays": [],
-  "activeBase": "Steppe_Mainland.png",
+  "activeBase": "assets/maap.png",
   "measurement": {
     "displayUnit": "km",
     "scales": {},
@@ -150,35 +37,13 @@
     "travelTimePresetIds": [],
     "travelDaysEnabled": false
   },
-  "pinSizeOverrides": {
-    "capitol": 75,
-    "heart-tower": 50
-  },
+  "pinSizeOverrides": {},
   "grids": [],
   "panClamp": true,
   "drawLayers": [],
   "drawings": [],
   "secondScreen": {
-    "markerRevealLayerIds": [],
     "showGrids": true
   },
-  "textLayers": [],
-  "deleted": [
-    {
-      "id": "undo_2y6ar0",
-      "label": "Delete marker layer: Default",
-      "createdAt": "2026-12-30T15:43:08.569Z",
-      "payload": {
-        "kind": "marker-layer",
-        "layer": {
-          "id": "default",
-          "name": "Default",
-          "visible": true,
-          "locked": false
-        },
-        "index": 0,
-        "mode": "delete-markers"
-      }
-    }
-  ]
+  "textLayers": []
 }
