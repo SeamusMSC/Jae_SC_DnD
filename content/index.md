@@ -9,7 +9,7 @@ title: Welcome to The World of Steppe
 
 ```zoommap
 imageBases:
-  - path: Steppe_Mainland.png
+  - path: player_map.png
 markerLayers:
   - Default
 minZoom: 0.05
